@@ -1,7 +1,7 @@
 // src/pages/Kpi2Page.tsx
 import { useEffect, useState } from "react";
 
-const API_BASE = "http://127.0.0.1:8000/api";
+const API_BASE = "https://inteligencianegocios-backend.onrender.com/api";
 
 type TopPlatoLocal = {
   nombre_plato: string;

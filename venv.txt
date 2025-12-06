@@ -3,3 +3,6 @@ source .venv-steven/bin/activate      # Mac/Linux
 # .venv\Scripts\activate.bat   # Windows
 
 pip install flask flask-cors numpy pandas joblib
+
+
+http://localhost:8000

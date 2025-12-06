@@ -165,7 +165,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({ visible, onClose }) => {
     setBotTyping(true);
 
     try {
-      const res = await fetch("http://localhost:8000/api/chat", {
+      const res = await fetch("https://inteligencianegocios-backend.onrender.com/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ message: text }),

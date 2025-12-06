@@ -25,7 +25,7 @@ type ResultadoSimulacion = {
   mensaje: string;
 };
 
-const API_BASE = "http://127.0.0.1:8000/api";
+const API_BASE = "https://inteligencianegocios-backend.onrender.com/api";
 
 export function Kpi1Page() {
   const [platos, setPlatos] = useState<Plato[]>([]);
